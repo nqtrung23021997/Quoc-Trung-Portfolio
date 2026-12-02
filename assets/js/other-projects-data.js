@@ -20,25 +20,26 @@ const otherProjectsData = [
     },
     projects: [
       { name: "New Women’s and Children’s Hospital (nWCH)", location: "Adelaide, SA" },
+      { name: "Ashford Hospital Refurbishment", location: "Adelaide, SA" },
       { name: "Woodville Medical Centre", location: "Adelaide, SA" },
       { name: "Calvary Elizabeth Vale Hospital", location: "Adelaide, SA" },
-      { name: "RFDS Port Augusta", location: "SA" },
-      { name: "The Queen Elizabeth Hospital Ward Block", location: "SA" },
+      { name: "RFDS Port Augusta", location: "Adelaide, SA" },
+      { name: "The Queen Elizabeth Hospital Ward Block", location: "Adelaide, SA" },
       { name: "Western Hospital", location: "Adelaide, SA" },
       { name: "Radiology SA 88 O’Connor Street", location: "North Adelaide, SA" },
       { name: "Latrobe Regional Hospital", location: "Melbourne, VIC" },
-      { name: "SA Health RMCLHN Security and Nurse Call", location: "SA" },
+      { name: "SA Health RMCLHN Security and Nurse Call", location: "Adelaide, SA" },
       { name: "Francis House", location: "UK" },
       { name: "Health Brisbane", location: "QLD" },
       { name: "Alice Springs Hospital New Hybrid Operating Facility", location: "NT" },
-      { name: "Women’s and Children’s Hospital (WCH)", location: "SA" },
+      { name: "Women’s and Children’s Hospital (WCH)", location: "Adelaide, SA" },
       { name: "Limestone Coast Mount Gambier Hospital", location: "SA" },
       { name: "Limestone Coast Naracoorte Hospital", location: "SA" },
-      { name: "WCH Additional Sustainment Works", location: "SA" },
-      { name: "KIHS Infrastructure & Worker Upgrades", location: "SA" },
-      { name: "WCH Adolescent Services", location: "SA" },
-      { name: "PHH Calvary Private Hospital", location: "SA" },
-      { name: "School of the Air (SOTA) Tenancy", location: "SA" }
+      { name: "WCH Additional Sustainment Works", location: "Adelaide, SA" },
+      { name: "KIHS Infrastructure & Worker Upgrades", location: "Adelaide, SA" },
+      { name: "WCH Adolescent Services", location: "Adelaide, SA" },
+      { name: "PHH Calvary Private Hospital", location: "Adelaide, SA" },
+      { name: "School of the Air (SOTA) Tenancy", location: "Adelaide, SA" }
     ]
   },
   {
@@ -101,9 +102,10 @@ const otherProjectsData = [
       vi: "Trường Học, Thư Viện & Khuôn Viên Đại Học"
     },
     projects: [
-      { name: "St Martins Primary School", location: "SA" },
-      { name: "Cabra Aquinas Building", location: "SA" },
-      { name: "Blackfriars Priory School – Existing Library", location: "SA" },
+      { name: "St Columba Junior School", location: "Adelaide, SA" },
+      { name: "St Martins Primary School", location: "Adelaide, SA" },
+      { name: "Cabra Aquinas Building", location: "Adelaide, SA" },
+      { name: "Blackfriars Priory School – Existing Library", location: "Adelaide, SA" },
       { name: "UniSA Mawson Lakes", location: "Adelaide, SA" }
     ]
   },
