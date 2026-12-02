@@ -61,7 +61,7 @@
   <!-- HUD Specs -->
   <g font-family="'Space Grotesk', monospace" font-size="12" fill="#B4B9C2">
     <text x="40" y="50" fill="#C0FF6B" font-weight="bold" font-size="14">TRANSIT LIGHTING RENEWAL // AGi32 SIMULATION</text>
-    <text x="40" y="70">CLIENT: PUBLIC TRANSPORT AUTHORITY (PTA WA) &amp; LUCID</text>
+    <text x="40" y="70">SECTOR: RAIL &amp; PASSENGER TRANSIT INFRASTRUCTURE</text>
     <text x="40" y="90">STANDARD: AS/NZS 1158 &amp; AS/NZS 1680 WORKPLACE ILLUMINANCE</text>
     
     <rect x="580" y="35" width="180" height="70" rx="6" fill="#14171C" stroke="#808080" stroke-opacity="0.4"/>

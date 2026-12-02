@@ -11,18 +11,20 @@ const i18n = {
       about: "About",
       skills: "Skills",
       projects: "Projects",
+      otherProjects: "Other Projects",
       experience: "Experience",
       contact: "Contact",
       downloadCV: "Download CV",
       viewOutsource: "Hire for Outsource"
     },
     hero: {
-      statusBadge: "Available for Senior Roles & Outsource Projects",
+      statusBadge: "Available for Professional Engineer Roles & Outsource Projects",
       greeting: "Hello, I am",
       name: "Quoc Trung Nguyen",
       aka: "(Andy Trung)",
       title: "Electrical BIM Services Designer || BIM Leader",
-      subHeadline: "Master of Engineering (Electrical & Electronic) | Flinders University, South Australia",
+      eduBachelor: "Bachelor of Engineering (Electrical & Electronic) | Ton Duc Thang University, Vietnam",
+      eduMaster: "Master of Engineering (Electrical & Electronic) | Flinders University, South Australia",
       intro: "A dedicated Digital Professional and Electrical BIM Services Engineer in South Australia with 5+ years of combined experience across Australia and Vietnam. Specialized in high-stakes healthcare campuses ($3.2B AUD), hyperscale data centers ($150M+ AUD), and public infrastructure. Bringing technical precision, Australian Standards compliance (AS/NZS), and advanced BIM LOD 400-500 execution to deliver world-class infrastructure.",
       btnProjects: "Explore Key Projects",
       btnContact: "Get In Touch",
@@ -40,6 +42,7 @@ const i18n = {
     },
     about: {
       badge: "Professional Story",
+      avatarName: "Mr. Quoc Trung NGUYEN",
       title: "Engineered with Passion, Driven by Precision",
       p1: "Born and raised in Ho Chi Minh City, Vietnam, my fascination with structural and electrical engineering was sparked at an early age watching towering construction cranes reshape the urban skyline. That early curiosity evolved into a dedicated career path at the intersection of power engineering and digital construction technology.",
       p2: "Having completed my Master of Engineering (Electrical & Electronic) at Flinders University in Adelaide, South Australia, I now serve as a Digital Professional, Electrical Services Designer, and BIM Lead for premier consulting engineering teams in South Australia. My day-to-day focus centers on detailing complex electrical power distribution, advanced AGi32 photometric simulations, clash-free BIM coordination, and ensuring strict compliance with Australian Standards (AS/NZS 3000, 1680, 1158, 1768).",
@@ -104,6 +107,14 @@ const i18n = {
       filterInfrastructure: "Infrastructure",
       modalNotice: "Click outside or press ESC to close"
     },
+    otherProjects: {
+      badge: "Sector Directory",
+      title: "Other Projects",
+      subtitle: "Comprehensive track record of BIM delivery, electrical modeling, and lighting coordination across 11 industry sectors.",
+      filterAll: "All Sectors",
+      countSingular: "Project",
+      countPlural: "Projects"
+    },
     experience: {
       badge: "Career Trajectory",
       title: "Work Experience & Track Record",
@@ -167,18 +178,20 @@ const i18n = {
       about: "Giới Thiệu",
       skills: "Kỹ Năng",
       projects: "Dự Án",
+      otherProjects: "Các Dự Án Khác",
       experience: "Kinh Nghiệm",
       contact: "Liên Hệ",
       downloadCV: "Tải CV",
       viewOutsource: "Hợp Tác Outsource"
     },
     hero: {
-      statusBadge: "Sẵn sàng cho vị trí Kỹ Sư Cấp Cao & Dự Án Outsource",
+      statusBadge: "Available for Professional Engineer Roles & Outsource Projects",
       greeting: "Xin chào, tôi là",
       name: "Nguyễn Quốc Trung",
       aka: "(Andy Trung)",
       title: "Electrical BIM Services Designer || BIM Leader",
-      subHeadline: "Thạc sĩ Kỹ thuật Điện - Điện tử | Đại học Flinders, Nam Úc",
+      eduBachelor: "Kỹ sư Kỹ thuật Điện - Điện tử | Đại học Tôn Đức Thắng, Việt Nam",
+      eduMaster: "Thạc sĩ Kỹ thuật Điện - Điện tử | Đại học Flinders, Nam Úc",
       intro: "Chuyên viên Kỹ thuật số và Kỹ sư Thiết kế Dịch vụ Điện & BIM tại Nam Úc với hơn 5 năm kinh nghiệm thực chiến tại Úc và Việt Nam. Tham gia thiết kế chi tiết các đại công trình bệnh viện trị giá 3.2 tỷ AUD, cụm trung tâm dữ liệu siêu quy mô (150M+ AUD) và hạ tầng giao thông. Làm chủ toàn diện tiêu chuẩn Úc (AS/NZS), công nghệ BIM LOD 400-500 và kỹ thuật chiếu sáng trắc quang tiên tiến.",
       btnProjects: "Xem Dự Án Tiêu Biểu",
       btnContact: "Liên Hệ Hợp Tác",
@@ -196,6 +209,7 @@ const i18n = {
     },
     about: {
       badge: "Hành Trình Nghề Nghiệp",
+      avatarName: "Kỹ sư Quốc Trung NGUYỄN",
       title: "Đam Mê Kỹ Thuật, Vững Vàng Từng Chi Tiết",
       p1: "Là một chàng trai sinh ra và lớn lên ở TpHCM với niềm đam mê kĩ thuật xây dựng từ nhỏ sau những lần được nhìn thấy các cẩu tháp xây dựng vươn cao giữa các công trường. Sự tò mò và yêu thích đó đã dẫn lối tôi bén duyên với ngành điện chuyên ngành xây dựng điện dân dụng và ứng dụng BIM trong các dự án xây dựng hiện đại.",
       p2: "Sau khi hoàn thành xuất sắc chương trình Thạc sĩ Ứng dụng tại Trường Đại học Flinders (Nam Úc), tôi hiện đang làm việc cho một tập đoàn tư vấn thiết kế hàng đầu tại Nam Úc với vai trò Chuyên viên Kỹ thuật số (Digital Professional), Kỹ sư Thiết kế Dịch vụ Điện và Trưởng nhóm BIM Điện (BIM Lead Electrical). Công việc chuyên môn bao gồm: triển khai chi tiết hệ thống điện, đọc hiểu và tối ưu bản vẽ xây dựng, tính toán chiếu sáng trắc quang AGi32, điều phối mô hình BIM và quản lý hồ sơ kỹ thuật theo tiêu chuẩn Úc (AS/NZS 3000, 1680, 1158, 1768).",
@@ -259,6 +273,14 @@ const i18n = {
       filterDataCenter: "Data Center",
       filterInfrastructure: "Hạ Tầng Giao Thông",
       modalNotice: "Bấm ra ngoài hoặc nhấn phím ESC để đóng"
+    },
+    otherProjects: {
+      badge: "Danh Mục Theo Lĩnh Vực",
+      title: "Các Dự Án Khác",
+      subtitle: "Tổng hợp các dự án đã tham gia triển khai BIM, thiết kế và điều phối hệ thống điện qua 11 lĩnh vực xây dựng.",
+      filterAll: "Tất Cả Lĩnh Vực",
+      countSingular: "Dự Án",
+      countPlural: "Dự Án"
     },
     experience: {
       badge: "Hành Trình Sự Nghiệp",

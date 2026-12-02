@@ -16,7 +16,7 @@ const projectsData = [
       en: "New Women’s and Children’s Hospital",
       vi: "Bệnh Viện Phụ Sản & Nhi Đồng Mới (nWCH)"
     },
-    client: "South Australian Government / Healthcare Sector",
+    client: "Healthcare Sector / Major Medical Campus",
     scale: "$3.2 Billion AUD",
     location: "Adelaide, South Australia",
     period: "2024 - Present",
@@ -75,7 +75,7 @@ const projectsData = [
       en: "Hyperscale Data Centers Portfolio",
       vi: "Chuỗi Trung Tâm Dữ Liệu Hyperscale Cấp Cao"
     },
-    client: "Oliver. J. Nilsen / Aurecon / Microsoft / John Holland",
+    client: "Microsoft / Aurecon / John Holland",
     scale: "$150M+ AUD per facility",
     location: "Melbourne & Adelaide, Australia",
     period: "2023 - 2024",
@@ -88,8 +88,8 @@ const projectsData = [
       vi: "Phát triển hạ tầng BIM trọng yếu, hệ thống busway và bản vẽ thi công điện chi tiết cho các trung tâm dữ liệu siêu quy mô MEL04, MEL05, MEL07, MEL11 và NEXTDC A1."
     },
     fullDesc: {
-      en: "Hyperscale data centers require Tier III/IV uptime reliability, massive power density, and millimeter-level spatial coordination. Working with Oliver. J. Nilsen and partnering with Aurecon, Microsoft, and John Holland, Quoc Trung coordinated high-power electrical distribution, main switchboards (MSB), standby generator couplings, and server hall cable tray topologies.",
-      vi: "Các trung tâm dữ liệu siêu quy mô đòi hỏi tiêu chuẩn vận hành Tier III/IV khắt khe, mật độ công suất cực lớn và mức độ chuẩn xác không gian đến từng milimet. Làm việc tại Oliver. J. Nilsen cùng các đối tác hàng đầu như Aurecon, Microsoft và John Holland, Quốc Trung trực tiếp điều phối mạng lưới phân phối điện công suất lớn, tủ điện tổng (MSB), máy phát dự phòng và hạ tầng máng cáp phòng server."
+      en: "Hyperscale data centers require Tier III/IV uptime reliability, massive power density, and millimeter-level spatial coordination. Partnering with major industry stakeholders including Aurecon, Microsoft, and John Holland, Quoc Trung coordinated high-power electrical distribution, main switchboards (MSB), standby generator couplings, and server hall cable tray topologies.",
+      vi: "Các trung tâm dữ liệu siêu quy mô đòi hỏi tiêu chuẩn vận hành Tier III/IV khắt khe, mật độ công suất cực lớn và mức độ chuẩn xác không gian đến từng milimet. Phối hợp chặt chẽ cùng các đối tác công nghệ và kỹ thuật hàng đầu như Aurecon, Microsoft và John Holland, Quốc Trung trực tiếp điều phối mạng lưới phân phối điện công suất lớn, tủ điện tổng (MSB), máy phát dự phòng và hạ tầng máng cáp phòng server."
     },
     metrics: [
       { label: { en: "Facility Scope", vi: "Quy Mô" }, value: "5+ Data Centers" },
@@ -134,7 +134,7 @@ const projectsData = [
       en: "PTA Western Australia Lighting Renewal",
       vi: "Dự Án Nâng Cấp Chiếu Sáng Cơ Quan Vận Tải Nam/Tây Úc (PTA)"
     },
-    client: "Public Transport Authority (Western Australia) / Lucid Consulting",
+    client: "Rail Transit Infrastructure / Lucid Consulting",
     scale: "$1.0M+ AUD",
     location: "Western Australia",
     period: "2024",
@@ -147,8 +147,8 @@ const projectsData = [
       vi: "Chủ trì tính toán chiếu sáng trắc quang nâng cao, tối ưu năng lượng và thẩm định tuân thủ tiêu chuẩn bằng AGi32 cho hệ thống nhà ga xe lửa và hành lang giao thông."
     },
     fullDesc: {
-      en: "The Public Transport Authority of Western Australia required an extensive infrastructure renewal to enhance pedestrian safety, CCTV visual clarity, and reduce energy consumption across rail corridors and transit interchanges. Quoc Trung utilized AGi32 to simulate complex luminaire optics, verify uniformity ratios, and guarantee compliance with AS/NZS 1158 (Lighting for roads and public spaces) and AS/NZS 1680.",
-      vi: "Cơ quan Vận tải Công cộng Tây Úc triển khai dự án nâng cấp quy mô nhằm tăng cường an toàn hành khách, cải thiện độ rõ nét cho hệ thống camera giám sát và cắt giảm năng lượng tiêu thụ trên các hành lang đường sắt và trạm trung chuyển. Quốc Trung sử dụng AGi32 để mô phỏng quang phổ đèn phức tạp, kiểm tra độ đồng đều ánh sáng và đảm bảo tuân thủ tiêu chuẩn AS/NZS 1158 và AS/NZS 1680."
+      en: "The Western Australia passenger rail transit network required an extensive infrastructure renewal to enhance pedestrian safety, CCTV visual clarity, and reduce energy consumption across rail corridors and transit interchanges. Quoc Trung utilized AGi32 to simulate complex luminaire optics, verify uniformity ratios, and guarantee compliance with AS/NZS 1158 (Lighting for roads and public spaces) and AS/NZS 1680.",
+      vi: "Mạng lưới giao thông đường sắt hành khách Tây Úc triển khai dự án nâng cấp quy mô nhằm tăng cường an toàn hành khách, cải thiện độ rõ nét cho hệ thống camera giám sát và cắt giảm năng lượng tiêu thụ trên các hành lang đường sắt và trạm trung chuyển. Quốc Trung sử dụng AGi32 để mô phỏng quang phổ đèn phức tạp, kiểm tra độ đồng đều ánh sáng và đảm bảo tuân thủ tiêu chuẩn AS/NZS 1158 và AS/NZS 1680."
     },
     metrics: [
       { label: { en: "Safety Compliance", vi: "Tiêu Chuẩn An Toàn" }, value: "100% AS/NZS" },
@@ -192,7 +192,7 @@ const projectsData = [
       en: "Aviation & Commercial Hubs (Brisbane & Melbourne Airport)",
       vi: "Hạ Tầng Sân Bay Quốc Tế Brisbane, Melbourne & Marina Bay Sands"
     },
-    client: "Aurecon Group Offshoring Team",
+    client: "Aviation & Major Commercial Portfolios",
     scale: "Multi-Million Global Packages",
     location: "Australia & Singapore",
     period: "2021 - 2022",
@@ -205,8 +205,8 @@ const projectsData = [
       vi: "Thẩm tra thiết kế kỹ thuật điện, sơ đồ nguyên lý một sợi (SLD) và điều phối các gói mô hình BIM cho các sân bay quốc tế và công trình điểm nhấn."
     },
     fullDesc: {
-      en: "During his tenure at Aurecon Group, Quoc Trung contributed to major international engineering packages across Australia and Singapore. Responsibilities covered rigorous review of single line diagrams, cable routing optimization through heavy passenger terminals, and BIM delivery across concept, tender, and detailed design phases.",
-      vi: "Trong thời gian làm việc tại Aurecon Group, Quốc Trung đã đóng góp vào các gói hồ sơ kỹ thuật quốc tế lớn tại Úc và Singapore. Trách nhiệm bao gồm thẩm tra nghiêm ngặt sơ đồ nguyên lý một sợi, tối ưu hóa đường đi dây cáp qua các nhà ga sân bay đông đúc và hoàn thiện hồ sơ BIM từ giai đoạn thiết kế ý tưởng, đấu thầu đến thiết kế kỹ thuật thi công."
+      en: "Contributing to major international engineering packages across Australia and Singapore, Quoc Trung performed rigorous reviews of single line diagrams, cable routing optimization through heavy passenger terminals, and BIM delivery across concept, tender, and detailed design phases.",
+      vi: "Đóng góp tích cực vào các gói hồ sơ kỹ thuật sân bay quốc tế và tổ hợp thương mại lớn tại Úc và Singapore, Quốc Trung phụ trách thẩm tra nghiêm ngặt sơ đồ nguyên lý một sợi, tối ưu hóa đường đi dây cáp qua các nhà ga sân bay đông đúc và hoàn thiện hồ sơ BIM từ giai đoạn thiết kế ý tưởng, đấu thầu đến thiết kế kỹ thuật thi công."
     },
     metrics: [
       { label: { en: "Market", vi: "Thị Trường" }, value: "Australia & Singapore" },
@@ -247,7 +247,7 @@ const projectsData = [
       en: "Commercial Tower & Institutional Facilities (NDY Projects)",
       vi: "Tòa Nhà Thương Mại & Cơ Sở Giáo Dục Quốc Tế (Norman Disney & Young)"
     },
-    client: "Indochine Engineering (Offshore for NDY Australia - UK)",
+    client: "Commercial Towers & Institutions (NDY AU & UK)",
     scale: "Various Major Projects",
     location: "Australia, UK & Vietnam",
     period: "2020",
@@ -260,8 +260,8 @@ const projectsData = [
       vi: "Triển khai sơ đồ nguyên lý điện, bố trí hệ thống phân phối nguồn và mô hình hóa BIM cho các khách hàng thương mại lớn tại thị trường Úc và Vương quốc Anh."
     },
     fullDesc: {
-      en: "At Indochine Engineering, Quoc Trung served on the dedicated offshore engineering team for NDY (Norman Disney & Young). He performed electrical design verification, single line diagrams (SLD), switchboard load balancing, and BIM coordination for top-tier commercial office towers and higher education campuses.",
-      vi: "Tại Indochine Engineering, Quốc Trung là thành viên đội ngũ kỹ thuật offshore chuyên trách cho NDY (Norman Disney & Young). Anh trực tiếp thẩm định thiết kế điện, sơ đồ nguyên lý (SLD), cân bằng phụ tải tủ điện và điều phối mô hình BIM cho các tòa nhà văn phòng hạng A và các trường đại học."
+      en: "Dedicated to engineering packages for NDY (Norman Disney & Young), Quoc Trung performed electrical design verification, single line diagrams (SLD), switchboard load balancing, and BIM coordination for top-tier commercial office towers and higher education campuses.",
+      vi: "Chuyên trách triển khai các gói hồ sơ kỹ thuật cho NDY (Norman Disney & Young), Quốc Trung trực tiếp thẩm định thiết kế điện, sơ đồ nguyên lý (SLD), cân bằng phụ tải tủ điện và điều phối mô hình BIM cho các tòa nhà văn phòng hạng A và các trường đại học."
     },
     metrics: [
       { label: { en: "Market", vi: "Thị Trường" }, value: "AU & UK Standards" },

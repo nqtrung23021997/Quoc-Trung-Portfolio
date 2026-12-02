@@ -41,6 +41,7 @@ Trung website html/
 │   ├── js/
 │   │   ├── i18n-data.js                 # Từ điển dữ liệu song ngữ (Tiếng Việt & English)
 │   │   ├── projects-data.js             # Dữ liệu danh mục dự án nổi bật và thông số kỹ thuật
+│   │   ├── other-projects-data.js       # Dữ liệu các dự án khác phân loại theo 11 lĩnh vực
 │   │   ├── skills-data.js               # Danh mục kỹ năng, phần mềm và mức độ chuyên môn
 │   │   ├── experience-data.js           # Dữ liệu dòng thời gian kinh nghiệm và trách nhiệm
 │   │   ├── canvas-bg.js                 # Canvas đồ họa tương tác vi mạch điện / mạng lưới BIM

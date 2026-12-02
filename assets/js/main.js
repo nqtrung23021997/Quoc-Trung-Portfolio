@@ -18,6 +18,7 @@ const CONFIG = {
 const STATE = {
   lang: localStorage.getItem('andy_portfolio_lang') || CONFIG.DEFAULT_LANG,
   activeSkillTab: 'all',
+  activeOtherProjectSector: 'all',
   selectedProject: null
 };
 
@@ -27,6 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initNavigation();
   initSkills();
   initProjects();
+  initOtherProjects();
   initExperience();
   initContactForm();
   initScrollAnimations();
@@ -99,6 +101,7 @@ function setLanguage(lang) {
   // Re-render dynamic sections in current language
   renderSkills(STATE.activeSkillTab);
   renderProjects();
+  renderOtherProjects(STATE.activeOtherProjectSector);
   renderExperience();
 
   // If modal is open, re-render modal
@@ -118,7 +121,7 @@ function initNavigation() {
   const hamburger = document.getElementById('hamburger-btn');
   const mobileNav = document.getElementById('mobile-nav');
   const mobileBackdrop = document.getElementById('mobile-backdrop');
-  const mobileLinks = mobileNav.querySelectorAll('.nav-link');
+  const mobileLinks = mobileNav ? mobileNav.querySelectorAll('a') : [];
 
   function toggleMenu() {
     hamburger.classList.toggle('is-active');
@@ -128,6 +131,7 @@ function initNavigation() {
   }
 
   function closeMenu() {
+    if (!hamburger || !mobileNav || !mobileBackdrop) return;
     hamburger.classList.remove('is-active');
     mobileNav.classList.remove('open');
     mobileBackdrop.classList.remove('open');
@@ -137,6 +141,11 @@ function initNavigation() {
   if (hamburger) hamburger.addEventListener('click', toggleMenu);
   if (mobileBackdrop) mobileBackdrop.addEventListener('click', closeMenu);
   mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mobileNav && mobileNav.classList.contains('open')) {
+      closeMenu();
+    }
+  });
 
   // Scroll Spy to highlight active section in navbar
   const sections = document.querySelectorAll('section[id]');
@@ -254,8 +263,14 @@ function renderProjects() {
           <h3 class="project-title">${title}</h3>
           <p class="project-short-desc">${shortDesc}</p>
           <div class="project-metrics-pills">
-            <span class="metric-pill">📍 ${proj.location}</span>
-            <span class="metric-pill">🏗️ ${proj.client.split('/')[0]}</span>
+            <span class="metric-pill">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>${proj.location}</span>
+            </span>
+            <span class="metric-pill">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
+              <span>${proj.client.split('/')[0].trim()}</span>
+            </span>
           </div>
           <div class="project-footer">
             <div class="project-tools-preview">
@@ -332,6 +347,84 @@ function closeProjectModal() {
   if (modalOverlay) modalOverlay.classList.remove('open');
   document.body.style.overflow = '';
   STATE.selectedProject = null;
+}
+
+/* --------------------------------------------------------------------------
+   4B. Other Projects Section (Categorized Sector Cards)
+   -------------------------------------------------------------------------- */
+function initOtherProjects() {
+  renderOtherProjects(STATE.activeOtherProjectSector);
+}
+
+function renderOtherProjects(activeSector = 'all') {
+  const tabsContainer = document.getElementById('other-projects-tabs');
+  const gridContainer = document.getElementById('other-projects-container');
+  if (!gridContainer || typeof otherProjectsData === 'undefined') return;
+
+  const t = i18n[STATE.lang].otherProjects;
+  const totalCount = otherProjectsData.reduce((sum, sec) => sum + sec.projects.length, 0);
+
+  // Render sector filter tabs
+  if (tabsContainer) {
+    const tabsMarkup = [
+      `<button class="skill-tab-btn ${activeSector === 'all' ? 'active' : ''}" data-sector="all">${t.filterAll} (${totalCount})</button>`,
+      ...otherProjectsData.map(sec => {
+        const shortLabel = (sec.title[STATE.lang] || sec.title.en)
+          .replace(' Projects', '')
+          .replace('Dự Án ', '')
+          .replace(/\s*\([^)]*\)/g, '');
+        return `<button class="skill-tab-btn ${activeSector === sec.filterKey ? 'active' : ''}" data-sector="${sec.filterKey}">${shortLabel} (${sec.projects.length})</button>`;
+      })
+    ].join('');
+
+    tabsContainer.innerHTML = tabsMarkup;
+
+    tabsContainer.querySelectorAll('.skill-tab-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        STATE.activeOtherProjectSector = e.currentTarget.getAttribute('data-sector');
+        renderOtherProjects(STATE.activeOtherProjectSector);
+      });
+    });
+  }
+
+  const filteredSectors = activeSector === 'all'
+    ? otherProjectsData
+    : otherProjectsData.filter(sec => sec.filterKey === activeSector);
+
+  const isSingleFilter = activeSector !== 'all';
+
+  gridContainer.innerHTML = filteredSectors.map(sec => {
+    const title = sec.title[STATE.lang] || sec.title.en;
+    const subtitle = sec.subtitle[STATE.lang] || sec.subtitle.en;
+    const countLabel = sec.projects.length === 1 ? t.countSingular : t.countPlural;
+    const useTwoCols = (sec.spanTwo && !isSingleFilter) || (isSingleFilter && sec.projects.length >= 6);
+    const cardSpanClass = sec.spanTwo && !isSingleFilter ? 'sector-card-wide' : (isSingleFilter ? 'sector-card-focused' : '');
+
+    return `
+      <article class="sector-card ${cardSpanClass} reveal-on-scroll">
+        <div class="sector-card-header">
+          <div class="sector-meta-row">
+            <span class="sector-code">${sec.code}</span>
+            <span class="sector-count-pill">${sec.projects.length} ${countLabel}</span>
+          </div>
+          <h3 class="sector-title">${title}</h3>
+          <p class="sector-subtitle">${subtitle}</p>
+        </div>
+
+        <ul class="sector-project-list ${useTwoCols ? 'sector-list-two-col' : ''}">
+          ${sec.projects.map((proj, idx) => `
+            <li class="sector-project-item">
+              <span class="sector-item-index">${String(idx + 1).padStart(2, '0')}</span>
+              <span class="sector-item-name">${proj.name}</span>
+              <span class="sector-item-loc">${proj.location}</span>
+            </li>
+          `).join('')}
+        </ul>
+      </article>
+    `;
+  }).join('');
+
+  observeRevealElements();
 }
 
 /* --------------------------------------------------------------------------

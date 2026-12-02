@@ -69,7 +69,7 @@
   <g font-family="'Space Grotesk', monospace" font-size="12" fill="#B4B9C2">
     <text x="40" y="50" fill="#6DB5CA" font-weight="bold" font-size="14">HYPERSCALE DATA CENTERS // TIER III / IV</text>
     <text x="40" y="70">FACILITIES: MEL04, MEL05, MEL07, MEL11 &amp; NEXTDC A1</text>
-    <text x="40" y="90">STAKEHOLDERS: MICROSOFT | JOHN HOLLAND | AURECON | NILSEN</text>
+    <text x="40" y="90">STAKEHOLDERS: MICROSOFT | JOHN HOLLAND | AURECON</text>
     
     <rect x="580" y="35" width="180" height="70" rx="6" fill="#14171C" stroke="#808080" stroke-opacity="0.4"/>
     <text x="595" y="60" fill="#F5F7FA" font-size="11">POWER DENSITY</text>

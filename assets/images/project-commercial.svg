@@ -43,7 +43,7 @@
   <!-- HUD Specs -->
   <g font-family="'Space Grotesk', monospace" font-size="12" fill="#B4B9C2">
     <text x="40" y="50" fill="#C0FF6B" font-weight="bold" font-size="14">COMMERCIAL HIGH-RISE // NDY CLIENT PORTFOLIO</text>
-    <text x="40" y="70">FIRM: INDOCHINE ENGINEERING (OFFSHORING FOR NDY AU &amp; UK)</text>
+    <text x="40" y="70">PORTFOLIO: COMMERCIAL &amp; INSTITUTIONAL (NDY AU &amp; UK)</text>
     <text x="40" y="90">DISCIPLINE: 3-PHASE LOAD BALANCING, SLD, SCHEMATIC DESIGN</text>
     
     <rect x="580" y="35" width="180" height="70" rx="6" fill="#14171C" stroke="#808080" stroke-opacity="0.4"/>
